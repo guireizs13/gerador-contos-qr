@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "titulo": "O Alienista",
+    "autor": "Machado de Assis",
+    "texto": "As crónicas da vila de Itaguaí dizem que em tempos remotos vivera ali um certo médico, o Dr. Simão Bacamarte..."
+  },
+  {
+    "id": 2,
+    "titulo": "A Cartomante",
+    "autor": "Machado de Assis",
+    "texto": "Hamlet observa a Horácio que há mais coisas no céu e na terra do que sonha a nossa filosofia..."
+  }
+]
